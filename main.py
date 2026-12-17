@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "I hold your season finale hostage at 11:58 until you change "
-    "\"password123\" — Greg next door has streamed off me since "
-    "2019, and he at least says thank you nightly."
+    "I take your finale hostage at 11:58 until 'password123' "
+    "changes — Greg next door streams off me since 2019, and "
+    "he says thank you."
 )
 
 
